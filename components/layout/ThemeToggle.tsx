@@ -19,9 +19,9 @@ export function ThemeToggle() {
         {theme === "dark" ? "Dark" : "Light"} theme active
       </span>
       {theme === "dark" ? (
-        <Sun className="h-[1.2rem] w-[1.2rem] fill-yellow-400" />
-      ) : (
         <Moon className="h-[1.2rem] w-[1.2rem]" />
+      ) : (
+        <Sun className="h-[1.2rem] w-[1.2rem] fill-yellow-400" />
       )}
     </Button>
   );
